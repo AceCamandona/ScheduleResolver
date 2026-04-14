@@ -16,7 +16,7 @@ class ScheduleProvider extends ChangeNotifier {
     required TimeOfDay startTime, required TimeOfDay endTime,
     required int urgency, required int importance, required double estimatedEffortHours,
     required String energyLevel,
-}){
+  }){
     final newTask = TaskModel(
         id: _uuid.v4(),
         title: title,

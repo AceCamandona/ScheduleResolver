@@ -25,9 +25,9 @@ class TaskModel {
     return{
       'id':id,'title':title,'category':category,
       'date': date.toIso8601String().split('T').first,
-      'startTime':'\${startTime.hour}: \${startTime.minute}',
-      'endTime':'\${endTime.hour}: \${endTime.minute}',
-      'urgency':urgency,'importrance':importance,
+      'startTime':'${startTime.hour}: ${startTime.minute}',
+      'endTime':'${endTime.hour}: ${endTime.minute}',
+      'urgency':urgency,'import6ance':importance,
       'estimatedEffortHours':estimatedEffortHours,'energyLevel':energyLevel,
     };
   }

@@ -3,11 +3,11 @@ class ScheduleAnalysist {
   final String conflicts;
   final String rankedTasks;
   final String recommendedSchedule;
-  final String explantion;
+  final String explanation;
 
   ScheduleAnalysist({
    required this.conflicts, required this.rankedTasks,
-   required this.recommendedSchedule, required this.explantion,
+   required this.recommendedSchedule, required this.explanation,
 });
 
 
